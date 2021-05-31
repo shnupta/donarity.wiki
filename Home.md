@@ -18,7 +18,7 @@ cd donarity
 npm install
 ```
 
-Grab the `.env.local` file (pinned in Discord) and place it in the root directory of the project (e.g. next to the `package.json` file). At this point you'll need to have your postgres database running. Go and edit the `.env.local`, at the bottom you will find `DATABASE_URL`. Edit this string so it matches this format but with your username (and password if when you setup postgres you made one):
+Grab the `.env` file (pinned in Discord) and place it in the root directory of the project (e.g. next to the `package.json` file). At this point you'll need to have your postgres database running. Go and edit the `.env.local`, at the bottom you will find `DATABASE_URL`. Edit this string so it matches this format but with your username (and password if when you setup postgres you made one):
 ```
 postgres://YOUR-USERNAME:PASSWORD@127.0.0.1:5432/postgres?synchronize=true
 ```
