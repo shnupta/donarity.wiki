@@ -16,5 +16,5 @@ Running this command, you may get a message saying that your database has drifte
 
 After this your database should be ready to go. You can view the models using the Prisma Studio, you do this by running:
 ```
-npx Prisma Studio
+npx prisma studio
 ```
