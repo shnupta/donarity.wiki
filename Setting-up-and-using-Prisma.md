@@ -2,7 +2,7 @@ Make sure you have the latest version of the repo by pulling. Run `npm install` 
 
 Have a look at `prisma/schema.prisma`, this is where our models (users, accounts, posts, charities etc.) are defined.
 
-Ensure you have your local Postgres database running and that inside your `.env` file you have the `DATABASE_DEV_URL` correctly set. It will be of the form `DATABASE__DEV_URL=postgres://YOUR-USERNAME:PASSWORD@127.0.0.1:5432/DATABASE-NAME?synchronize=true`. (The dev url is for your local database).
+Ensure you have your local Postgres database running and that inside your `.env` file you have the `DATABASE_DEV_URL` correctly set. It will be of the form `DATABASE_DEV_URL=postgres://YOUR-USERNAME:PASSWORD@127.0.0.1:5432/DATABASE-NAME?synchronize=true`. (The dev url is for your local database).
 
 Next you will need to migrate your database to match the Prisma schema. You do this with the following:
 
