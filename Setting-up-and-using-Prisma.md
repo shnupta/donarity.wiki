@@ -17,10 +17,16 @@ Running this command, you may get a message saying that your database has drifte
 If you are just wishing to apply existing changes, perhaps from a git pull, just run:
 
 ```
-npx prisma deploy
+npx prisma db push
 ```
 
 After this your database should be ready to go. You can view the models using the Prisma Studio, you do this by running:
 ```
 npx prisma studio
+```
+
+For deploying the migrations to the remote server you would do all the dev work locally as seen above so that your migration is created. Then change your schema to use `DATABASE_DEV_URL` and then run:
+
+```
+npx prisma migrate deploy
 ```
