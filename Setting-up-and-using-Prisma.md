@@ -7,7 +7,7 @@ Ensure you have your local Postgres database running and that inside your `.env`
 Next you will need to migrate your database to match the Prisma schema. You do this with the following:
 
 ```
-prisma migrate dev --name migration_name
+npx prisma migrate dev --name migration_name
 ```
 
 where migration name is the name of your change. E.g. `--name add-bio-to-user`
